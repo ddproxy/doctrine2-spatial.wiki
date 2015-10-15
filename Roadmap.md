@@ -1,1 +1,1 @@
-* [http://www.gaia-gis.it/gaia-sins/spatialite-sql-4.3.0.html](Spatialite)
+* [Spatialite](http://www.gaia-gis.it/gaia-sins/spatialite-sql-4.3.0.html)
